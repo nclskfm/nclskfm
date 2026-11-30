@@ -1,11 +1,11 @@
 ## Hi there 👋
 
-### Joke of the day (Sun Nov 29 2026)
+### Joke of the day (Mon Nov 30 2026)
 <!-- joke -->
->Chuck Norris eats beef jerky and craps gunpowder. Then, he uses that gunpowder to make a bullet, which he uses to kill a cow and make more beef jerky. Some people refer to this as the 'Circle of Life.'
+>Since 1940, the year Chuck Norris was born, roundhouse kick related deaths have increased 13,000 percent.
 <!-- /joke -->
 
-*Last update: Sun, 29 Nov 2026 04:45:45 GMT*
+*Last update: Mon, 30 Nov 2026 05:20:39 GMT*
 
 [![Update joke](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml/badge.svg)](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml)
 
