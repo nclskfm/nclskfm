@@ -1,11 +1,11 @@
 ## Hi there 👋
 
-### Joke of the day (Mon Nov 30 2026)
+### Joke of the day (Tue Dec 01 2026)
 <!-- joke -->
->Since 1940, the year Chuck Norris was born, roundhouse kick related deaths have increased 13,000 percent.
+>When you're Chuck Norris, anything + anything is equal to 1. One roundhouse kick to the face.
 <!-- /joke -->
 
-*Last update: Mon, 30 Nov 2026 05:20:39 GMT*
+*Last update: Tue, 01 Dec 2026 13:14:14 GMT*
 
 [![Update joke](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml/badge.svg)](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml)
 
