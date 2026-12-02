@@ -1,11 +1,11 @@
 ## Hi there 👋
 
-### Joke of the day (Tue Dec 01 2026)
+### Joke of the day (Wed Dec 02 2026)
 <!-- joke -->
->When you're Chuck Norris, anything + anything is equal to 1. One roundhouse kick to the face.
+>Computers make very fast and very accurate mistakes.
 <!-- /joke -->
 
-*Last update: Tue, 01 Dec 2026 13:14:14 GMT*
+*Last update: Wed, 02 Dec 2026 19:20:21 GMT*
 
 [![Update joke](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml/badge.svg)](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml)
 
