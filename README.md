@@ -1,11 +1,11 @@
 ## Hi there 👋
 
-### Joke of the day (Wed Dec 02 2026)
+### Joke of the day (Thu Dec 03 2026)
 <!-- joke -->
->Computers make very fast and very accurate mistakes.
+>Wo hu cang long. The translation from Mandarin Chinese reads: 'Crouching Chuck, Hidden Norris'
 <!-- /joke -->
 
-*Last update: Wed, 02 Dec 2026 19:20:21 GMT*
+*Last update: Thu, 03 Dec 2026 22:57:36 GMT*
 
 [![Update joke](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml/badge.svg)](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml)
 
