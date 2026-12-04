@@ -1,11 +1,11 @@
 ## Hi there 👋
 
-### Joke of the day (Thu Dec 03 2026)
+### Joke of the day (Fri Dec 04 2026)
 <!-- joke -->
->Wo hu cang long. The translation from Mandarin Chinese reads: 'Crouching Chuck, Hidden Norris'
+>undefined
 <!-- /joke -->
 
-*Last update: Thu, 03 Dec 2026 22:57:36 GMT*
+*Last update: Fri, 04 Dec 2026 12:11:10 GMT*
 
 [![Update joke](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml/badge.svg)](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml)
 
