@@ -1,11 +1,11 @@
 ## Hi there 👋
 
-### Joke of the day (Fri Dec 04 2026)
+### Joke of the day (Sat Dec 05 2026)
 <!-- joke -->
->undefined
+>I don't see women as objects. I consider each to be in a class of her own.
 <!-- /joke -->
 
-*Last update: Fri, 04 Dec 2026 12:11:10 GMT*
+*Last update: Sat, 05 Dec 2026 05:22:55 GMT*
 
 [![Update joke](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml/badge.svg)](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml)
 
