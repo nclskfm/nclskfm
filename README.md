@@ -1,11 +1,11 @@
 ## Hi there 👋
 
-### Joke of the day (Sat Dec 05 2026)
+### Joke of the day (Sun Dec 06 2026)
 <!-- joke -->
->I don't see women as objects. I consider each to be in a class of her own.
+>What was going through the minds of all of Chuck Norris' victims before they died? His shoe.
 <!-- /joke -->
 
-*Last update: Sat, 05 Dec 2026 05:22:55 GMT*
+*Last update: Sun, 06 Dec 2026 04:58:47 GMT*
 
 [![Update joke](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml/badge.svg)](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml)
 
