@@ -1,11 +1,11 @@
 ## Hi there 👋
 
-### Joke of the day (Sun Dec 06 2026)
+### Joke of the day (Mon Dec 07 2026)
 <!-- joke -->
->What was going through the minds of all of Chuck Norris' victims before they died? His shoe.
+>Chuck Norris is not hung like a horse. Horses are hung like Chuck Norris.
 <!-- /joke -->
 
-*Last update: Sun, 06 Dec 2026 04:58:47 GMT*
+*Last update: Mon, 07 Dec 2026 05:23:24 GMT*
 
 [![Update joke](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml/badge.svg)](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml)
 
