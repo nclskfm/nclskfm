@@ -1,11 +1,11 @@
 ## Hi there 👋
 
-### Joke of the day (Tue Dec 08 2026)
+### Joke of the day (Wed Dec 09 2026)
 <!-- joke -->
->Erik Naggum: “Microsoft is not the answer. Microsoft is the question. NO is the answer.”
+>According to Einstein's theory of relativity, Chuck Norris can actually roundhouse kick you yesterday.
 <!-- /joke -->
 
-*Last update: Tue, 08 Dec 2026 09:08:07 GMT*
+*Last update: Wed, 09 Dec 2026 08:43:23 GMT*
 
 [![Update joke](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml/badge.svg)](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml)
 
