@@ -1,11 +1,11 @@
 ## Hi there 👋
 
-### Joke of the day (Wed Dec 09 2026)
+### Joke of the day (Thu Dec 10 2026)
 <!-- joke -->
->According to Einstein's theory of relativity, Chuck Norris can actually roundhouse kick you yesterday.
+>Chuck Norris lost his virginity before his dad did.
 <!-- /joke -->
 
-*Last update: Wed, 09 Dec 2026 08:43:23 GMT*
+*Last update: Thu, 10 Dec 2026 12:12:44 GMT*
 
 [![Update joke](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml/badge.svg)](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml)
 
