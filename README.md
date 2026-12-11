@@ -1,11 +1,11 @@
 ## Hi there 👋
 
-### Joke of the day (Thu Dec 10 2026)
+### Joke of the day (Fri Dec 11 2026)
 <!-- joke -->
->Chuck Norris lost his virginity before his dad did.
+>Chuck Norris can drink an entire gallon of milk in thirty-seven seconds.
 <!-- /joke -->
 
-*Last update: Thu, 10 Dec 2026 12:12:44 GMT*
+*Last update: Fri, 11 Dec 2026 12:56:17 GMT*
 
 [![Update joke](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml/badge.svg)](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml)
 
