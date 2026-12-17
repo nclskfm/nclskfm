@@ -1,11 +1,11 @@
 ## Hi there 👋
 
-### Joke of the day (Wed Dec 16 2026)
+### Joke of the day (Thu Dec 17 2026)
 <!-- joke -->
->Chuck Norris brushes his teeth with a mixture of iron shavings, industrial paint remover, and wood-grain alcohol.
+>Roses are #ff0000, violets are #0000ff, I use hex codes, but I'd use RGB for you
 <!-- /joke -->
 
-*Last update: Wed, 16 Dec 2026 10:39:23 GMT*
+*Last update: Thu, 17 Dec 2026 03:59:04 GMT*
 
 [![Update joke](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml/badge.svg)](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml)
 
