@@ -1,11 +1,11 @@
 ## Hi there 👋
 
-### Joke of the day (Sun Dec 20 2026)
+### Joke of the day (Mon Dec 21 2026)
 <!-- joke -->
->Chuck Norris and Mr. T walked into a bar. The bar was instantly destroyed, as that level of awesome cannot be contained in one building.
+>Chuck Norris once challenged Lance Armstrong in a 'Who has more testicles?' contest. Chuck Norris won by 5.
 <!-- /joke -->
 
-*Last update: Sun, 20 Dec 2026 02:57:09 GMT*
+*Last update: Mon, 21 Dec 2026 03:17:27 GMT*
 
 [![Update joke](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml/badge.svg)](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml)
 
