@@ -1,11 +1,11 @@
 ## Hi there 👋
 
-### Joke of the day (Wed Dec 23 2026)
+### Joke of the day (Thu Dec 24 2026)
 <!-- joke -->
->Chuck Norris doesn't chew gum. Chuck Norris chews tin foil.
+>I have a good joke on Information Technology, but you won't get IT
 <!-- /joke -->
 
-*Last update: Wed, 23 Dec 2026 04:08:48 GMT*
+*Last update: Thu, 24 Dec 2026 04:16:08 GMT*
 
 [![Update joke](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml/badge.svg)](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml)
 
