@@ -1,11 +1,11 @@
 ## Hi there 👋
 
-### Joke of the day (Thu Dec 24 2026)
+### Joke of the day (Fri Dec 25 2026)
 <!-- joke -->
->I have a good joke on Information Technology, but you won't get IT
+>MacGyver can build an airplane out of gum and paper clips. Chuck Norris can kill him and take it.
 <!-- /joke -->
 
-*Last update: Thu, 24 Dec 2026 04:16:08 GMT*
+*Last update: Fri, 25 Dec 2026 03:57:29 GMT*
 
 [![Update joke](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml/badge.svg)](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml)
 
