@@ -1,11 +1,11 @@
 ## Hi there 👋
 
-### Joke of the day (Sat Dec 26 2026)
+### Joke of the day (Sun Dec 27 2026)
 <!-- joke -->
->Every SQL statement that Chuck Norris codes has an implicit 'COMMIT' in its end.
+>As a teen, Chuck Norris had sex with every nun in a convent tucked away in the hills of Tuscany. Nine months later the nuns gave birth to the 1972 Miami Dolphins, the only undefeated and untied team in professional football history.
 <!-- /joke -->
 
-*Last update: Sat, 26 Dec 2026 03:55:54 GMT*
+*Last update: Sun, 27 Dec 2026 03:36:39 GMT*
 
 [![Update joke](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml/badge.svg)](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml)
 
