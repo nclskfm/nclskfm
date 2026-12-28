@@ -1,11 +1,11 @@
 ## Hi there 👋
 
-### Joke of the day (Sun Dec 27 2026)
+### Joke of the day (Mon Dec 28 2026)
 <!-- joke -->
->As a teen, Chuck Norris had sex with every nun in a convent tucked away in the hills of Tuscany. Nine months later the nuns gave birth to the 1972 Miami Dolphins, the only undefeated and untied team in professional football history.
+>What was going through the minds of all of Chuck Norris' victims before they died? His shoe.
 <!-- /joke -->
 
-*Last update: Sun, 27 Dec 2026 03:36:39 GMT*
+*Last update: Mon, 28 Dec 2026 03:59:16 GMT*
 
 [![Update joke](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml/badge.svg)](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml)
 
