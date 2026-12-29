@@ -1,11 +1,11 @@
 ## Hi there 👋
 
-### Joke of the day (Mon Dec 28 2026)
+### Joke of the day (Tue Dec 29 2026)
 <!-- joke -->
->What was going through the minds of all of Chuck Norris' victims before they died? His shoe.
+>Chuck Norris starts everyday with a protein shake made from Carnation Instant Breakfast, one dozen eggs, pure Colombian cocaine, and rattlesnake venom. He injects it directly into his neck with a syringe.
 <!-- /joke -->
 
-*Last update: Mon, 28 Dec 2026 03:59:16 GMT*
+*Last update: Tue, 29 Dec 2026 05:22:38 GMT*
 
 [![Update joke](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml/badge.svg)](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml)
 
