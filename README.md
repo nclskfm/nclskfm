@@ -1,11 +1,11 @@
 ## Hi there 👋
 
-### Joke of the day (Tue Dec 29 2026)
+### Joke of the day (Wed Dec 30 2026)
 <!-- joke -->
->Chuck Norris starts everyday with a protein shake made from Carnation Instant Breakfast, one dozen eggs, pure Colombian cocaine, and rattlesnake venom. He injects it directly into his neck with a syringe.
+>Chuck Norris ordered a Big Mac at Burger King, and got one.
 <!-- /joke -->
 
-*Last update: Tue, 29 Dec 2026 05:22:38 GMT*
+*Last update: Wed, 30 Dec 2026 04:17:41 GMT*
 
 [![Update joke](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml/badge.svg)](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml)
 
