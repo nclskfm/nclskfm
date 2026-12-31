@@ -1,11 +1,11 @@
 ## Hi there 👋
 
-### Joke of the day (Wed Dec 30 2026)
+### Joke of the day (Thu Dec 31 2026)
 <!-- joke -->
->Chuck Norris ordered a Big Mac at Burger King, and got one.
+>Chuck Norris doesn't chew gum. Chuck Norris chews tin foil.
 <!-- /joke -->
 
-*Last update: Wed, 30 Dec 2026 04:17:41 GMT*
+*Last update: Thu, 31 Dec 2026 04:28:35 GMT*
 
 [![Update joke](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml/badge.svg)](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml)
 
