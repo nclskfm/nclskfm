@@ -1,11 +1,11 @@
 ## Hi there 👋
 
-### Joke of the day (Thu Dec 31 2026)
+### Joke of the day (Fri Jan 01 2027)
 <!-- joke -->
->Chuck Norris doesn't chew gum. Chuck Norris chews tin foil.
+>Windows isn’t a virus atleast viruses do something.
 <!-- /joke -->
 
-*Last update: Thu, 31 Dec 2026 04:28:35 GMT*
+*Last update: Fri, 01 Jan 2027 04:45:17 GMT*
 
 [![Update joke](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml/badge.svg)](https://github.com/nclskfm/nclskfm/actions/workflows/joke.yml)
 
